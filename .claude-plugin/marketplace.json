@@ -1,0 +1,25 @@
+{
+  "name": "pyform-marketplace",
+  "owner": {
+    "name": "pyform",
+    "email": "hello@pyform.app"
+  },
+  "metadata": {
+    "description": "Official pyform plugin for creating professional forms from natural language",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pyform",
+      "source": "./",
+      "description": "Create professional forms on pyform from natural language. Setup your API Key and start generating forms instantly.",
+      "version": "0.1.0",
+      "author": {
+        "name": "pyform"
+      },
+      "homepage": "https://pyform.app",
+      "keywords": ["forms", "surveys", "pyform", "form-builder", "questionnaire"],
+      "category": "productivity"
+    }
+  ]
+}

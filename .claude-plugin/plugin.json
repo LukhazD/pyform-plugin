@@ -1,0 +1,10 @@
+{
+  "name": "pyform",
+  "version": "0.1.0",
+  "description": "Create professional forms on pyform from natural language. Setup your API Key and start generating forms instantly.",
+  "author": {
+    "name": "pyform"
+  },
+  "homepage": "https://pyform.app",
+  "keywords": ["forms", "surveys", "pyform", "form-builder"]
+}

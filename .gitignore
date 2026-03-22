@@ -1,0 +1,4 @@
+.DS_Store
+.env
+*.plugin
+node_modules/
